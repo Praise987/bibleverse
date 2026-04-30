@@ -51,7 +51,7 @@ function BibleSearch() {
         });
       }
     } catch {
-      setError("Something went wrong, try again later");
+      setError("Something went wrong; try again later");
     }
 
     setLoading(false);
