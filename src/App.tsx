@@ -1,4 +1,4 @@
-import BibleSearch from "./BibleSearch";
+import BibleSearch from "./Biblesearch";
 
 function App() {
   return <BibleSearch />;

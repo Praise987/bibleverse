@@ -75,7 +75,11 @@ function BibleSearch() {
         <Card sx={{ maxWidth: 600, width: "100%", p: 3 }}>
           <CardContent>
            
-            <Box display="flex" justifyContent="space-between" alignItems="center">
+            <Box
+            sx={{ display: "flex",
+               justifyContent: "space-between",
+               alignItems: "center",
+                }}>
               <Typography variant="h4">
                 Bible Verse Finder
               </Typography>
@@ -126,14 +130,14 @@ function BibleSearch() {
 
          
             {loading && (
-              <Box textAlign="center" mt={3}>
+             <Box sx={{ textAlign: "center", mt: 3 }}>
                 <CircularProgress />
               </Box>
             )}
 
            
             {error && (
-              <Typography color="error" mt={2}>
+            <Typography color="error" sx={{ mt: 2 }}>
                 {error}
               </Typography>
             )}
@@ -146,15 +150,14 @@ function BibleSearch() {
                     {result.reference}
                   </Typography>
 
-                  <Typography mt={2}>
+                <Typography sx={{ mt: 2 }}>
                     {result.text}
                   </Typography>
 
-                  <Typography
-                    variant="subtitle2"
-                    color="text.secondary"
-                    mt={1}
-                  >
+             <Typography
+             variant="subtitle2"
+             color="text.secondary"
+              sx={{ mt: 1 }}>
                     {translation.toUpperCase()}
                   </Typography>
                 </CardContent>
