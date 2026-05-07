@@ -16,8 +16,8 @@ function BibleSearch() {
 
   const translations = [
     { label: "King James Version (KJV)", value: "kjv" },
-    { label: "World English Bible (WEB)", value: "web" },
-    { label: "American Standard Version (ASV)", value: "asv" },
+    { label: "Word English Bible (WEB)", value: "web" },
+    { label: "American Standard Versioon (ASv)", value: "asv" },
     { label: "Basic English Bible (BBE)", value: "bbe" },
   ];
 
@@ -51,7 +51,7 @@ function BibleSearch() {
         });
       }
     } catch {
-      setError("Something went wrong, try again later");
+      setError("Something went wrong; try again later");
     }
 
     setLoading(false);
@@ -59,20 +59,19 @@ function BibleSearch() {
 
   return (
     
-   <Box
+ <Box
   sx={{
-    minHeight: "100vh",
-     maxWidth: 600,
+    height: "100vh",
     width: "100%",
-    borderRadius: 4,
-    boxShadow: 6,
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
     p: 3,
-   
+    background:
+      "linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%)",
   }}
 >
+
         <Card sx={{ maxWidth: 600, width: "100%", p: 3 }}>
           <CardContent>
            
